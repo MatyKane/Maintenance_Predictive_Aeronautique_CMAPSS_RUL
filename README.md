@@ -72,7 +72,7 @@ Chaque moteur est simulé jusqu’à la panne : mon objectif est de prédire la 
               ↓
     rul_df ──► comparaison → RMSE / MAE / visualisations métier
 
-    ***
+***
 
 **🧑‍💻 Auteur**
 
